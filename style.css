@@ -1,0 +1,100 @@
+/* 
+	Syntax for CSS
+	selector {
+		property: value;
+	}
+*/
+/* The `*` universal selector selects all HTML elements.  */
+* {
+	font-family: "Roboto", sans-serif;
+	font-weight: <weight>;
+}
+
+/* element/tag selector - Selects all elements of a specific type. */
+/* Group Selector (,) - Selects multiple elements at once. */
+h1, p {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 600;
+}
+
+/* id selector (#) - Selects an element with a unique ID (used only once per page).*/
+#profile {
+	height: 250px;
+	width: 250px;
+
+	/* [optional] add a border-radius to create a circular shape to mimic the sample output */
+	border-radius: 50%;
+}
+
+body{
+	background-color: #330055;
+	background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 1000'%3E%3Cg %3E%3Ccircle fill='%23330055' cx='50' cy='0' r='50'/%3E%3Cg fill='%233c005e' %3E%3Ccircle cx='0' cy='50' r='50'/%3E%3Ccircle cx='100' cy='50' r='50'/%3E%3C/g%3E%3Ccircle fill='%23440066' cx='50' cy='100' r='50'/%3E%3Cg fill='%234d006f' %3E%3Ccircle cx='0' cy='150' r='50'/%3E%3Ccircle cx='100' cy='150' r='50'/%3E%3C/g%3E%3Ccircle fill='%23550077' cx='50' cy='200' r='50'/%3E%3Cg fill='%235e0080' %3E%3Ccircle cx='0' cy='250' r='50'/%3E%3Ccircle cx='100' cy='250' r='50'/%3E%3C/g%3E%3Ccircle fill='%23660088' cx='50' cy='300' r='50'/%3E%3Cg fill='%236f0091' %3E%3Ccircle cx='0' cy='350' r='50'/%3E%3Ccircle cx='100' cy='350' r='50'/%3E%3C/g%3E%3Ccircle fill='%23770099' cx='50' cy='400' r='50'/%3E%3Cg fill='%238000a2' %3E%3Ccircle cx='0' cy='450' r='50'/%3E%3Ccircle cx='100' cy='450' r='50'/%3E%3C/g%3E%3Ccircle fill='%238800aa' cx='50' cy='500' r='50'/%3E%3Cg fill='%239100b3' %3E%3Ccircle cx='0' cy='550' r='50'/%3E%3Ccircle cx='100' cy='550' r='50'/%3E%3C/g%3E%3Ccircle fill='%239900bb' cx='50' cy='600' r='50'/%3E%3Cg fill='%23a200c4' %3E%3Ccircle cx='0' cy='650' r='50'/%3E%3Ccircle cx='100' cy='650' r='50'/%3E%3C/g%3E%3Ccircle fill='%23aa00cc' cx='50' cy='700' r='50'/%3E%3Cg fill='%23b300d5' %3E%3Ccircle cx='0' cy='750' r='50'/%3E%3Ccircle cx='100' cy='750' r='50'/%3E%3C/g%3E%3Ccircle fill='%23bb00dd' cx='50' cy='800' r='50'/%3E%3Cg fill='%23c400e6' %3E%3Ccircle cx='0' cy='850' r='50'/%3E%3Ccircle cx='100' cy='850' r='50'/%3E%3C/g%3E%3Ccircle fill='%23cc00ee' cx='50' cy='900' r='50'/%3E%3Cg fill='%23d500f7' %3E%3Ccircle cx='0' cy='950' r='50'/%3E%3Ccircle cx='100' cy='950' r='50'/%3E%3C/g%3E%3Ccircle fill='%23D0F' cx='50' cy='1000' r='50'/%3E%3C/g%3E%3C/svg%3E");
+	background-attachment: fixed;
+	background-size: contain;
+}
+
+footer {
+    /* Set the background color of the footer to black */
+    background-color: black;
+
+	/* Make the footer span the entire width of the page */
+    width: 100%;
+
+    /* Use Flexbox to align content */
+	/* Use a layout system that helps with positioning elements */
+    display: flex;
+
+    /* Center content horizontally */
+    justify-content: center;
+
+    /* Center content vertically */
+    align-items: center;
+
+    /* Add spacing inside the footer */
+    padding: 10px;
+
+    /* Fix the footer at the bottom of the viewport */
+    position: fixed;
+
+    /* Align the footer to the left edge */
+    left: 0;
+
+    /* Keep the footer at the bottom of the page */
+    bottom: 0;
+}
+
+/* Class Selector (.) - Selects elements with a specific class (can be used multiple times). */
+.fa-globe, .fa-brands {
+    /* Make the icon size bigger */
+    font-size: 25px;
+
+    /* Change the icon color to white */
+    color: white;
+
+    /* Add space on the left and right (10px on both sides) */
+	/* TRBL */
+    margin: 0 10px 0 10px;
+}
+
+/* CSS pseudo-class -  is used to apply styles or visual feedback to an element based on its state or position */
+.fa-globe:hover, .fa-brands:hover {
+	/* Change the icon color to gray upon hover */
+	color: gray;
+}
+
+#landing {
+    /* Set the height to 80% of the viewport height */
+    height: 80vh;
+
+    /* Use Flexbox to center content */
+    display: flex;
+
+    /* Stack items on top of each other (like a column) */
+    flex-direction: column;
+
+    /* Center content vertically */
+    justify-content: center;
+
+    /* Center content horizontally */
+    align-items: center;
+}
